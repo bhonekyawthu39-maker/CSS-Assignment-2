@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+header{
+    color: #8b1e24;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.nav{
+  background-color: #ffffff;
+  color: #2b4c7e;
+  border-style: dotted;
+  border-color: #8b1e24;
+  padding: 25px;
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+.home {
+  color: blue;
+  text-decoration: none;
+}
+
+.source {
+    color: #8b1e24;
+  text-decoration: underline;
+}
+
+
+.dot {
+  color: #8b1e24;
+  font-size: 50px;
+  margin: 0 8px;
+  vertical-align: middle;
+}
+
+#h2{
+    color: #8b1e24;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.list_title{
+    font-size: larger;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.list{
+    list-style-type: lower-roman;
+    padding-left: 36px;
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+footer{
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
